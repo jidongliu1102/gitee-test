@@ -1,5 +1,4 @@
 央视频道,#genre#
-CCTV1,http://221.179.116.213:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,http://123.115.202.110:5001/608807420
 CCTV1,http://123.115.202.110:5001/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,http://123.115.202.110:5001/hls/1/index.m3u8
@@ -7,8 +6,6 @@ CCTV1,http://123.115.202.110:5001/udp://239.3.3.1:10001
 CCTV1,http://111.53.200.17:9003/hls/1/index.m3u8
 CCTV1,http://218.13.139.26:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,http://gd.109926.xyz:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV1,http://120.245.84.83:1234/608807420
-CCTV2,http://221.179.116.213:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2,http://123.115.202.110:5001/631780532
 CCTV2,http://123.115.202.110:5001/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2,http://123.115.202.110:5001/hls/2/index.m3u8
@@ -16,8 +13,6 @@ CCTV2,http://123.115.202.110:5001/udp://239.3.3.2:10001
 CCTV2,http://111.53.200.17:9003/hls/2/index.m3u8
 CCTV2,http://218.13.139.26:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2,http://gd.109926.xyz:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2,http://120.245.84.83:1234/631780532
-CCTV3,http://221.179.116.213:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3,http://123.115.202.110:5001/624878271
 CCTV3,http://123.115.202.110:5001/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3,http://123.115.202.110:5001/hls/3/index.m3u8
@@ -45,9 +40,7 @@ CCTV3,http://110.72.75.174:808/hls/37/index.m3u8
 CCTV3,http://110.72.78.78:808/hls/37/index.m3u8
 CCTV3,http://gd.109926.xyz:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3,http://110.72.71.138:808/hls/37/index.m3u8
-CCTV3,http://120.245.84.83:1234/624878271
 CCTV3,http://110.72.71.182:808/hls/37/index.m3u8
-CCTV4,http://221.179.116.213:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://123.115.202.110:5001/631780421
 CCTV4,http://123.115.202.110:5001/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://123.115.202.110:5001/hls/4/index.m3u8
@@ -55,12 +48,8 @@ CCTV4,http://123.115.202.110:5001/udp://239.3.3.4:10001
 CCTV4,http://111.53.200.17:9003/hls/4/index.m3u8
 CCTV4,http://218.13.139.26:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://gd.109926.xyz:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4,http://120.245.84.83:1234/631780421
 CCTV4欧洲,http://123.115.202.110:5001/608807419
-CCTV4欧洲,http://120.245.84.83:1234/608807419
 CCTV4美洲,http://123.115.202.110:5001/608807416
-CCTV4美洲,http://120.245.84.83:1234/608807416
-CCTV5,http://221.179.116.213:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5,http://123.115.202.110:5001/641886683
 CCTV5,http://123.115.202.110:5001/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5,http://123.115.202.110:5001/hls/5/index.m3u8
@@ -88,9 +77,7 @@ CCTV5,http://110.72.75.174:808/hls/38/index.m3u8
 CCTV5,http://110.72.78.78:808/hls/38/index.m3u8
 CCTV5,http://gd.109926.xyz:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5,http://110.72.71.138:808/hls/38/index.m3u8
-CCTV5,http://120.245.84.83:1234/641886683
 CCTV5,http://110.72.71.182:808/hls/38/index.m3u8
-CCTV5+,http://221.179.116.213:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5+,http://110.72.64.226:808/hls/14/index.m3u8
 CCTV5+,http://110.72.87.245:808/hls/14/index.m3u8
 CCTV5+,http://110.72.67.11:808/hls/14/index.m3u8
@@ -114,7 +101,6 @@ CCTV5+,http://110.72.75.174:808/hls/14/index.m3u8
 CCTV5+,http://110.72.78.78:808/hls/14/index.m3u8
 CCTV5+,http://110.72.71.138:808/hls/14/index.m3u8
 CCTV5+,http://110.72.71.182:808/hls/14/index.m3u8
-CCTV6,http://221.179.116.213:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6,http://123.115.202.110:5001/624878396
 CCTV6,http://123.115.202.110:5001/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6,http://123.115.202.110:5001/hls/6/index.m3u8
@@ -142,9 +128,7 @@ CCTV6,http://110.72.75.174:808/hls/39/index.m3u8
 CCTV6,http://110.72.78.78:808/hls/39/index.m3u8
 CCTV6,http://gd.109926.xyz:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6,http://110.72.71.138:808/hls/39/index.m3u8
-CCTV6,http://120.245.84.83:1234/624878396
 CCTV6,http://110.72.71.182:808/hls/39/index.m3u8
-CCTV7,http://221.179.116.213:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7,http://123.115.202.110:5001/673168121
 CCTV7,http://123.115.202.110:5001/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7,http://123.115.202.110:5001/hls/7/index.m3u8
@@ -172,9 +156,7 @@ CCTV7,http://110.72.75.174:808/hls/5/index.m3u8
 CCTV7,http://110.72.78.78:808/hls/5/index.m3u8
 CCTV7,http://gd.109926.xyz:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7,http://110.72.71.138:808/hls/5/index.m3u8
-CCTV7,http://120.245.84.83:1234/673168121
 CCTV7,http://110.72.71.182:808/hls/5/index.m3u8
-CCTV8,http://221.179.116.213:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8,http://123.115.202.110:5001/624878356
 CCTV8,http://123.115.202.110:5001/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8,http://123.115.202.110:5001/hls/8/index.m3u8
@@ -202,9 +184,7 @@ CCTV8,http://110.72.75.174:808/hls/40/index.m3u8
 CCTV8,http://110.72.78.78:808/hls/40/index.m3u8
 CCTV8,http://gd.109926.xyz:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8,http://110.72.71.138:808/hls/40/index.m3u8
-CCTV8,http://120.245.84.83:1234/624878356
 CCTV8,http://110.72.71.182:808/hls/40/index.m3u8
-CCTV9,http://221.179.116.213:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://123.115.202.110:5001/673168140
 CCTV9,http://123.115.202.110:5001/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://123.115.202.110:5001/hls/9/index.m3u8
@@ -212,8 +192,6 @@ CCTV9,http://123.115.202.110:5001/udp://239.3.3.9:10001
 CCTV9,http://111.53.200.17:9003/hls/10/index.m3u8
 CCTV9,http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://gd.109926.xyz:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9,http://120.245.84.83:1234/673168140
-CCTV10,http://221.179.116.213:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://123.115.202.110:5001/624878405
 CCTV10,http://123.115.202.110:5001/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://123.115.202.110:5001/hls/10/index.m3u8
@@ -221,8 +199,6 @@ CCTV10,http://123.115.202.110:5001/udp://239.3.3.10:10001
 CCTV10,http://111.53.200.17:9003/hls/11/index.m3u8
 CCTV10,http://218.13.139.26:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://gd.109926.xyz:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV10,http://120.245.84.83:1234/624878405
-CCTV11,http://221.179.116.213:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://123.115.202.110:5001/667987558
 CCTV11,http://123.115.202.110:5001/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://123.115.202.110:5001/hls/11/index.m3u8
@@ -230,8 +206,6 @@ CCTV11,http://123.115.202.110:5001/udp://239.3.3.11:10001
 CCTV11,http://111.53.200.17:9003/hls/12/index.m3u8
 CCTV11,http://218.13.139.26:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://gd.109926.xyz:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV11,http://120.245.84.83:1234/667987558
-CCTV12,http://221.179.116.213:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://123.115.202.110:5001/673168185
 CCTV12,http://123.115.202.110:5001/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://123.115.202.110:5001/hls/12/index.m3u8
@@ -239,7 +213,6 @@ CCTV12,http://123.115.202.110:5001/udp://239.3.3.12:10001
 CCTV12,http://111.53.200.17:9003/hls/13/index.m3u8
 CCTV12,http://218.13.139.26:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://gd.109926.xyz:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV12,http://120.245.84.83:1234/673168185
 CCTV13,http://123.115.202.110:5001/608807423
 CCTV13,http://123.115.202.110:5001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://123.115.202.110:5001/hls/13/index.m3u8
@@ -247,8 +220,6 @@ CCTV13,http://123.115.202.110:5001/udp://239.3.3.13:10001
 CCTV13,http://111.53.200.17:9003/hls/14/index.m3u8
 CCTV13,http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://gd.109926.xyz:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13,http://120.245.84.83:1234/608807423
-CCTV14,http://221.179.116.213:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14,http://123.115.202.110:5001/624878440
 CCTV14,http://123.115.202.110:5001/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14,http://123.115.202.110:5001/hls/14/index.m3u8
@@ -256,8 +227,6 @@ CCTV14,http://123.115.202.110:5001/udp://239.3.3.14:10001
 CCTV14,http://111.53.200.17:9003/hls/15/index.m3u8
 CCTV14,http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14,http://gd.109926.xyz:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV14,http://120.245.84.83:1234/624878440
-CCTV15,http://221.179.116.213:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://123.115.202.110:5001/673168223
 CCTV15,http://123.115.202.110:5001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://123.115.202.110:5001/hls/15/index.m3u8
@@ -265,62 +234,44 @@ CCTV15,http://123.115.202.110:5001/udp://239.3.3.15:10001
 CCTV15,http://111.53.200.17:9003/hls/16/index.m3u8
 CCTV15,http://218.13.139.26:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,http://gd.109926.xyz:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV15,http://120.245.84.83:1234/673168223
 CCTV16,http://123.115.202.110:5001/hls/16/index.m3u8
 CCTV16,http://123.115.202.110:5001/udp://239.3.3.16:10001
 CCTV16,http://111.53.200.17:9003/hls/17/index.m3u8
-CCTV17,http://221.179.116.213:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV17,http://111.53.200.17:9003/hls/18/index.m3u8
 CCTV17,http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV17,http://gd.109926.xyz:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+CGTN,http://139.227.221.198:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 CGTN,http://123.115.202.110:5001/609017205
-CGTN,http://120.245.84.83:1234/609017205
 CGTN俄语,http://123.115.202.110:5001/609006446
-CGTN俄语,http://120.245.84.83:1234/609006446
 CGTN法语,http://123.115.202.110:5001/609006476
-CGTN法语,http://120.245.84.83:1234/609006476
 
 中数传媒,#genre#
 CHC影迷电影,http://123.115.202.110:5001/952383261
-CHC影迷电影,http://120.245.84.83:1234/952383261
-CHC家庭影院,http://221.179.116.213:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC家庭影院,http://123.115.202.110:5001/644368373
 CHC家庭影院,http://218.13.139.26:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC家庭影院,http://gd.109926.xyz:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
-CHC家庭影院,http://120.245.84.83:1234/644368373
-CHC动作电影,http://221.179.116.213:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC动作电影,http://123.115.202.110:5001/644368714
 CHC动作电影,http://58.54.146.106:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-CHC动作电影,http://120.245.84.83:1234/644368714
 风云剧场,http://123.115.202.110:5001/hls/57/index.m3u8
 风云剧场,http://123.115.202.110:5001/udp://239.3.3.57:10001
 风云足球,http://58.54.146.106:85/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 世界地理,http://58.54.146.106:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 央视台球,http://58.54.146.106:85/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 梨园频道,http://123.115.202.110:5001/hntv-154
-梨园频道,http://120.245.84.83:1234/961930369
-梨园频道,http://42.231.60.42:808/hls/30/index.m3u8
 武术世界,http://123.115.202.110:5001/hntv-156
-武术世界,http://120.245.84.83:1234/958475359
-武术世界,http://42.231.60.42:808/hls/31/index.m3u8
 书法频道,http://123.115.202.110:5001/968663920
-书法频道,http://120.245.84.83:1234/968663920
 金鹰纪实,http://123.115.202.110:5001/proxy/mgtv-316.m3u8
 金鹰纪实,http://58.54.146.106:85/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 发现之旅,http://123.115.202.110:5001/624878970
-发现之旅,http://120.245.84.83:1234/624878970
 国学频道,http://123.115.202.110:5001/hntv-194
 环球旅游,http://123.115.202.110:5001/958475356
-环球旅游,http://120.245.84.83:1234/958475356
 文物宝库,http://123.115.202.110:5001/hntv-155
-文物宝库,http://42.231.60.42:808/hls/29/index.m3u8
 老故事,http://123.115.202.110:5001/884121956
-老故事,http://120.245.84.83:1234/884121956
 快乐垂钓,http://123.115.202.110:5001/961930263
 快乐垂钓,http://123.115.202.110:5001/proxy/mgtv-218.m3u8
-快乐垂钓,http://120.245.84.83:1234/961930263
 
 卫视频道,#genre#
+重庆卫视,http://139.227.221.198:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 重庆卫视,http://183.239.248.218:8181/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://123.115.202.110:5001/738910914
 重庆卫视,http://123.115.202.110:5001/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -331,8 +282,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 重庆卫视,http://58.54.146.106:85/tsfile/live/0122_2.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://60.223.94.153:9003/hls/24/index.m3u8
 重庆卫视,http://gd.109926.xyz:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视,http://120.245.84.83:1234/738910914
-江苏卫视,http://221.179.116.213:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
+江苏卫视,http://139.227.221.198:85/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 江苏卫视,http://183.239.248.218:8181/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 江苏卫视,http://123.115.202.110:5001/623899368
 江苏卫视,http://123.115.202.110:5001/proxy/jstv-670.m3u8
@@ -342,8 +292,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 江苏卫视,http://123.115.202.110:5001/udp://239.3.3.20:10001
 江苏卫视,http://111.53.200.17:9003/hls/24/index.m3u8
 江苏卫视,http://58.54.146.106:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视,http://120.245.84.83:1234/623899368
-浙江卫视,http://221.179.116.213:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视,http://139.227.221.198:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 浙江卫视,http://183.239.248.218:8181/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视,http://123.115.202.110:5001/live/channel4k2160p.m3u8
 浙江卫视,http://123.115.202.110:5001/relay/cztv-101.m3u8
@@ -352,7 +301,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 浙江卫视,http://123.115.202.110:5001/udp://239.3.3.26:10001
 浙江卫视,http://111.53.200.17:9003/hls/21/index.m3u8
 浙江卫视,http://58.54.146.106:85/tsfile/live/0124_2.m3u8?key=txiptv&playlive=1&authid=0
-东方卫视,http://221.179.116.213:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,http://139.227.221.198:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
 东方卫视,http://123.115.202.110:5001/651632648
 东方卫视,http://123.115.202.110:5001/proxy/kankanews-1.m3u8
 东方卫视,http://123.115.202.110:5001/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -362,8 +311,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 东方卫视,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,http://60.223.94.153:9003/hls/25/index.m3u8
 东方卫视,http://gd.109926.xyz:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-东方卫视,http://120.245.84.83:1234/651632648
-深圳卫视,http://221.179.116.213:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
+深圳卫视,http://139.227.221.198:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 深圳卫视,http://183.239.248.218:8181/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视,http://123.115.202.110:5001/proxy/sztv-24725.m3u8
 深圳卫视,http://123.115.202.110:5001/proxy/sztv-7867.m3u8
@@ -374,7 +322,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 深圳卫视,http://218.13.139.26:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视,http://58.54.146.106:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视,http://gd.109926.xyz:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-北京卫视,http://221.179.116.213:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
+北京卫视,http://139.227.221.198:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 北京卫视,http://183.239.248.218:8181/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://123.115.202.110:5001/proxy/beijing-tv-sn.m3u8
 北京卫视,http://123.115.202.110:5001/630287636
@@ -386,8 +334,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 北京卫视,http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://60.223.94.153:9003/hls/17/index.m3u8
 北京卫视,http://gd.109926.xyz:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-北京卫视,http://120.245.84.83:1234/630287636
-山东卫视,http://221.179.116.213:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+山东卫视,http://139.227.221.198:85/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 山东卫视,http://183.239.248.218:8181/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视,http://123.115.202.110:5001/iqilu-sdtv
 山东卫视,http://123.115.202.110:5001/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -398,7 +345,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 山东卫视,http://58.54.146.106:85/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视,http://60.223.94.153:9003/hls/18/index.m3u8
 山东卫视,http://gd.109926.xyz:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-天津卫视,http://221.179.116.213:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
+天津卫视,http://139.227.221.198:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
 天津卫视,http://183.239.248.218:8181/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 天津卫视,http://123.115.202.110:5001/proxy/tianjin-satellite.m3u8
 天津卫视,http://123.115.202.110:5001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -408,13 +355,11 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 天津卫视,http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 天津卫视,http://60.223.94.153:9003/hls/22/index.m3u8
 天津卫视,http://gd.109926.xyz:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-贵州卫视,http://221.179.116.213:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://123.115.202.110:5001/proxy/gzstv-satellite.m3u8
 贵州卫视,http://123.115.202.110:5001/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://123.115.202.110:5001/hls/49/index.m3u8
 贵州卫视,http://123.115.202.110:5001/udp://239.3.3.49:10001
 贵州卫视,http://60.223.94.153:9003/hls/30/index.m3u8
-四川卫视,http://221.179.116.213:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://183.239.248.218:8181/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://123.115.202.110:5001/hls/31/index.m3u8
 四川卫视,http://123.115.202.110:5001/udp://239.3.3.31:10001
@@ -451,7 +396,6 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 广西卫视,http://110.72.78.78:808/hls/9/index.m3u8
 广西卫视,http://110.72.71.138:808/hls/9/index.m3u8
 广西卫视,http://110.72.71.182:808/hls/9/index.m3u8
-黑龙江卫视,http://221.179.116.213:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://183.239.248.218:8181/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://123.115.202.110:5001/738906901
 黑龙江卫视,http://123.115.202.110:5001/proxy/heilongjiang-hljws_own.m3u8
@@ -461,8 +405,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 黑龙江卫视,http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://60.223.94.153:9003/hls/31/index.m3u8
 黑龙江卫视,http://gd.109926.xyz:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-黑龙江卫视,http://120.245.84.83:1234/738906901
-安徽卫视,http://221.179.116.213:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
+安徽卫视,http://139.227.221.198:85/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
 安徽卫视,http://183.239.248.218:8181/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 安徽卫视,http://123.115.202.110:5001/proxy/anhui-ahwssx.m3u8
 安徽卫视,http://123.115.202.110:5001/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -478,12 +421,10 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 山西卫视,http://123.115.202.110:5001/udp://239.3.3.38:10001
 山西卫视,http://111.53.200.17:9003/hls/19/index.m3u8
 山西卫视,http://60.223.94.153:9003/hls/16/index.m3u8
-江西卫视,http://221.179.116.213:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 江西卫视,http://123.115.202.110:5001/783847495
 江西卫视,http://123.115.202.110:5001/proxy/jxntv-satellite.m3u8
 江西卫视,http://111.53.200.17:9003/hls/38/index.m3u8
-江西卫视,http://120.245.84.83:1234/783847495
-湖北卫视,http://221.179.116.213:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北卫视,http://139.227.221.198:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 湖北卫视,http://123.115.202.110:5001/947472496
 湖北卫视,http://123.115.202.110:5001/proxy/hbtv-431.m3u8
 湖北卫视,http://123.115.202.110:5001/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -493,7 +434,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 湖北卫视,http://218.13.139.26:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视,http://60.223.94.153:9003/hls/32/index.m3u8
 湖北卫视,http://gd.109926.xyz:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北卫视,http://120.245.84.83:1234/947472496
+旅游卫视,http://139.227.221.198:85/tsfile/live/0114_1.m3u8?key=txiptv&playlive=0&authid=0
 旅游卫视,http://123.115.202.110:5001/947472502
 旅游卫视,http://123.115.202.110:5001/hnntv-13
 旅游卫视,http://123.115.202.110:5001/hls/45/index.m3u8
@@ -518,7 +459,6 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 旅游卫视,http://110.72.75.174:808/hls/1/index.m3u8
 旅游卫视,http://110.72.78.78:808/hls/1/index.m3u8
 旅游卫视,http://110.72.71.138:808/hls/1/index.m3u8
-旅游卫视,http://120.245.84.83:1234/947472502
 旅游卫视,http://110.72.71.182:808/hls/1/index.m3u8
 陕西卫视,http://123.115.202.110:5001/738910838
 陕西卫视,http://123.115.202.110:5001/relay/shaanxi-satellite.m3u8
@@ -528,7 +468,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 陕西卫视,http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视,http://60.223.94.153:9003/hls/21/index.m3u8
 陕西卫视,http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-陕西卫视,http://120.245.84.83:1234/738910838
+东南卫视,http://139.227.221.198:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 东南卫视,http://183.239.248.218:8181/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://123.115.202.110:5001/849116810
 东南卫视,http://123.115.202.110:5001/relay/fjtv-province-665248966136664064.m3u8
@@ -538,7 +478,6 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 东南卫视,http://218.13.139.26:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://60.223.94.153:9003/hls/26/index.m3u8
 东南卫视,http://gd.109926.xyz:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-东南卫视,http://120.245.84.83:1234/849116810
 吉林卫视,http://123.115.202.110:5001/947472500
 吉林卫视,http://123.115.202.110:5001/proxy/jlntv-satellite.m3u8
 吉林卫视,http://123.115.202.110:5001/hls/36/index.m3u8
@@ -546,8 +485,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 吉林卫视,http://111.53.200.17:9003/hls/39/index.m3u8
 吉林卫视,http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视,http://gd.109926.xyz:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-吉林卫视,http://120.245.84.83:1234/947472500
-辽宁卫视,http://221.179.116.213:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
+辽宁卫视,http://139.227.221.198:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
 辽宁卫视,http://123.115.202.110:5001/630291707
 辽宁卫视,http://123.115.202.110:5001/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://123.115.202.110:5001/hls/28/index.m3u8
@@ -575,12 +513,11 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 辽宁卫视,http://110.72.78.78:808/hls/2/index.m3u8
 辽宁卫视,http://gd.109926.xyz:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://110.72.71.138:808/hls/2/index.m3u8
-辽宁卫视,http://120.245.84.83:1234/630291707
 辽宁卫视,http://110.72.71.182:808/hls/2/index.m3u8
 内蒙古卫视,http://123.115.202.110:5001/proxy/nmtv-satellite.m3u8
 内蒙古卫视,http://123.115.202.110:5001/hls/39/index.m3u8
 内蒙古卫视,http://123.115.202.110:5001/udp://239.3.3.39:10001
-湖南卫视,http://221.179.116.213:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南卫视,http://139.227.221.198:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
 湖南卫视,http://123.115.202.110:5001/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视,http://123.115.202.110:5001/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://123.115.202.110:5001/hls/19/index.m3u8
@@ -589,7 +526,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 湖南卫视,http://218.13.139.26:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://gd.109926.xyz:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视,http://221.179.116.213:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+广东卫视,http://139.227.221.198:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
 广东卫视,http://183.239.248.218:8181/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视,http://123.115.202.110:5001/608831231
 广东卫视,http://123.115.202.110:5001/proxy/gdtv-43.m3u8
@@ -619,11 +556,9 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 广东卫视,http://110.72.75.174:808/hls/11/index.m3u8
 广东卫视,http://110.72.78.78:808/hls/11/index.m3u8
 广东卫视,http://110.72.71.138:808/hls/11/index.m3u8
-广东卫视,http://120.245.84.83:1234/608831231
 广东卫视,http://110.72.71.182:808/hls/11/index.m3u8
 大湾区卫视,http://123.115.202.110:5001/608917627
 大湾区卫视,http://123.115.202.110:5001/proxy/gdtv-51.m3u8
-大湾区卫视,http://120.245.84.83:1234/608917627
 河南卫视,http://183.239.248.218:8181/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视,http://123.115.202.110:5001/790187291
 河南卫视,http://123.115.202.110:5001/hntv-145
@@ -631,7 +566,7 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 河南卫视,http://123.115.202.110:5001/udp://239.3.3.48:10001
 河南卫视,http://111.53.200.17:9003/hls/35/index.m3u8
 河南卫视,http://60.223.94.153:9003/hls/20/index.m3u8
-河南卫视,http://120.245.84.83:1234/790187291
+河北卫视,http://139.227.221.198:85/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
 河北卫视,http://123.115.202.110:5001/962042070
 河北卫视,http://123.115.202.110:5001/relay/hebtv-10524916.m3u8
 河北卫视,http://123.115.202.110:5001/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -641,13 +576,11 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 河北卫视,http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://60.223.94.153:9003/hls/19/index.m3u8
 河北卫视,http://gd.109926.xyz:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-河北卫视,http://120.245.84.83:1234/962042070
 宁夏卫视,http://123.115.202.110:5001/738910535
 宁夏卫视,https://123.115.202.110:5001/live/nxws1M.m3u8
 宁夏卫视,http://123.115.202.110:5001/hls/41/index.m3u8
 宁夏卫视,http://123.115.202.110:5001/udp://239.3.3.41:10001
 宁夏卫视,http://111.53.200.17:9003/hls/36/index.m3u8
-宁夏卫视,http://120.245.84.83:1234/738910535
 甘肃卫视,http://123.115.202.110:5001/relay/gansu-1.m3u8
 甘肃卫视,http://123.115.202.110:5001/hls/44/index.m3u8
 甘肃卫视,http://123.115.202.110:5001/udp://239.3.3.44:10001
@@ -659,7 +592,6 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 青海卫视,http://111.53.200.17:9003/hls/40/index.m3u8
 青海卫视,http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 青海卫视,http://gd.109926.xyz:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
-青海卫视,http://120.245.84.83:1234/947472506
 新疆卫视,http://123.115.202.110:5001/relay/xjtv-1.m3u8
 新疆卫视,http://123.115.202.110:5001/hls/43/index.m3u8
 新疆卫视,http://123.115.202.110:5001/udp://239.3.3.43:10001
@@ -667,11 +599,9 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 西藏卫视,http://123.115.202.110:5001/hls/42/index.m3u8
 西藏卫视,http://123.115.202.110:5001/udp://239.3.3.42:10001
 兵团卫视,http://123.115.202.110:5001/956923145
-兵团卫视,http://120.245.84.83:1234/956923145
 三沙卫视,http://183.239.248.218:8181/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 三沙卫视,http://123.115.202.110:5001/961023778
 三沙卫视,http://123.115.202.110:5001/hnntv-5
-三沙卫视,http://120.245.84.83:1234/961023778
 延边卫视,http://123.115.202.110:5001/proxy/jlntv-yanbian.m3u8
 金鹰卡通,http://123.115.202.110:5001/proxy/mgtv-287.m3u8
 金鹰卡通,http://123.115.202.110:5001/hls/50/index.m3u8
@@ -681,16 +611,13 @@ CHC动作电影,http://120.245.84.83:1234/644368714
 嘉佳卡通,http://123.115.202.110:5001/proxy/gdtv-66.m3u8
 嘉佳卡通,http://218.13.139.26:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 嘉佳卡通,http://gd.109926.xyz:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-嘉佳卡通,http://120.245.84.83:1234/614952364
 哈哈炫动,http://123.115.202.110:5001/proxy/kankanews-9.m3u8
 卡酷少儿,http://123.115.202.110:5001/proxy/beijing-tv-se.m3u8
 卡酷少儿,http://123.115.202.110:5001/hls/46/index.m3u8
 卡酷少儿,http://123.115.202.110:5001/udp://239.3.3.46:10001
 山东教育卫视,http://123.115.202.110:5001/609154353
-山东教育卫视,http://120.245.84.83:1234/609154353
 
 港台节目,#genre#
-翡翠台,http://221.179.116.213:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB星河,https://123.115.202.110:5001/163189/tvbxh
 天映频道,https://123.115.202.110:5001/163189/typd
 凤凰中文,http://123.115.202.110:5001/fengshows-chinese.flv?live=1
@@ -794,13 +721,11 @@ TVB星河,https://123.115.202.110:5001/163189/tvbxh
 江苏新闻,http://123.115.202.110:5001/proxy/jstv-668.m3u8
 江苏城市,http://123.115.202.110:5001/proxy/jstv-669.m3u8
 江苏教育,http://123.115.202.110:5001/proxy/jstv-666.m3u8
-江苏教育,http://120.245.84.83:1234/628008321
 江苏影视,http://123.115.202.110:5001/proxy/jstv-664.m3u8
 江苏综艺,http://123.115.202.110:5001/proxy/jstv-663.m3u8
 江苏体育休闲,http://123.115.202.110:5001/proxy/jstv-665.m3u8
 优漫卡通,http://123.115.202.110:5001/proxy/jstv-667.m3u8
 财富天下,http://123.115.202.110:5001/956923159
-财富天下,http://120.245.84.83:1234/956923159
 
 湖南节目,#genre#
 湖南都市,http://123.115.202.110:5001/proxy/mgtv-346.m3u8
@@ -826,7 +751,6 @@ TVB星河,https://123.115.202.110:5001/163189/tvbxh
 山东少儿,http://123.115.202.110:5001/iqilu-sepd
 
 广东频道,#genre#
-广东珠江,http://221.179.116.213:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 广东珠江,http://123.115.202.110:5001/proxy/gdtv-44.m3u8
 广东珠江,http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 广东珠江,http://gd.109926.xyz:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -839,7 +763,6 @@ TVB星河,https://123.115.202.110:5001/163189/tvbxh
 广东少儿,http://218.13.139.26:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 广东少儿,http://gd.109926.xyz:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 岭南戏曲,http://123.115.202.110:5001/proxy/gdtv-15.m3u8
-广东体育,http://221.179.116.213:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 广东体育,http://123.115.202.110:5001/proxy/gdtv-47.m3u8
 广东体育,http://218.13.139.26:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 广东体育,http://gd.109926.xyz:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -854,14 +777,11 @@ TVB星河,https://123.115.202.110:5001/163189/tvbxh
 纪实,http://123.115.202.110:5001/hls/53/index.m3u8
 纪实,http://123.115.202.110:5001/udp://239.3.3.53:10001
 财富天下,http://123.115.202.110:5001/956923159
-财富天下,http://120.245.84.83:1234/956923159
 足球,http://123.115.202.110:5001/hls/55/index.m3u8
 足球,http://123.115.202.110:5001/udp://239.3.3.55:10001
-足球,http://42.231.60.42:808/hls/87/index.m3u8
 
 未分类节目,#genre#
 24小时城市联赛轮播台,http://123.115.202.110:5001/915512915
-24小时城市联赛轮播台,http://120.245.84.83:1234/915512915
 Action Hollywood,https://123.115.202.110:5001/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
 Action Movies,https://123.115.202.110:5001/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8
 BRTV i生活,http://123.115.202.110:5001/proxy/beijing-tv-sh.m3u8
@@ -871,118 +791,70 @@ BRTV文艺,http://123.115.202.110:5001/proxy/beijing-tv-wy.m3u8
 BRTV新闻,http://123.115.202.110:5001/proxy/beijing-tv-xw.m3u8
 BRTV纪实科教,http://123.115.202.110:5001/proxy/beijing-tv-kj.m3u8
 BRTV财经,http://123.115.202.110:5001/proxy/beijing-tv-cj.m3u8
-BWF 经典回顾-2025世界巡回赛总决赛决赛 伪直播 10:00,http://120.245.84.83:1234/969922172
-CBA 北京控股VS四川锦城 北控主队 19:25,http://120.245.84.83:1234/970022031
-CBA 北京控股VS四川锦城 吴博文 19:20,http://120.245.84.83:1234/970022072
-CBA 北京控股VS四川锦城 四川主队 19:25,http://120.245.84.83:1234/970022015
-CBA 北京控股VS四川锦城 赛场原声 19:25,http://120.245.84.83:1234/970022007
-CBA 天津先行者VS上海久事 上海主队 19:25,http://120.245.84.83:1234/970021965
-CBA 天津先行者VS上海久事 天津主队 19:25,http://120.245.84.83:1234/970021977
-CBA 天津先行者VS上海久事 蔡凯臣 19:20,http://120.245.84.83:1234/970087797
-CBA 天津先行者VS上海久事 赛场原声 19:25,http://120.245.84.83:1234/970021868
-CBA 山东高速VS长白山恩都里 全场回放（庄宁宇、于德豪、徐咏） 19:25,http://120.245.84.83:1234/970143076
-CBA 山东高速VS长白山恩都里 全场回放（房峰浩） 19:25,http://120.245.84.83:1234/970143072
-CBA 山东高速VS长白山恩都里 全场回放（罗森） 19:25,http://120.245.84.83:1234/970143087
-CBA 山东高速VS长白山恩都里 全场回放（赛场原声） 19:25,http://120.245.84.83:1234/970143493
-CBA 山西汾酒VS北京首钢 北京主队 19:25,http://120.245.84.83:1234/970022233
-CBA 山西汾酒VS北京首钢 山西主队 19:25,http://120.245.84.83:1234/970022254
-CBA 山西汾酒VS北京首钢 赛场原声 19:25,http://120.245.84.83:1234/970022219
-CBA 山西汾酒VS北京首钢 邵化谦 杨鸣 季孟年 19:00,http://120.245.84.83:1234/970022273
-CBA 新疆广汇能源VS青岛崂山啤酒 刘圳展 陈正昊 19:40,http://120.245.84.83:1234/970022328
-CBA 新疆广汇能源VS青岛崂山啤酒 新疆主队 19:50,http://120.245.84.83:1234/970022311
-CBA 新疆广汇能源VS青岛崂山啤酒 赛场原声 19:50,http://120.245.84.83:1234/970022291
-CBA 新疆广汇能源VS青岛崂山啤酒 青岛主队 19:50,http://120.245.84.83:1234/970022304
-CBA 江苏肯帝亚VS宁波町渥 全场回放（石楷文、霍楠） 19:25,http://120.245.84.83:1234/970142652
-CBA 江苏肯帝亚VS宁波町渥 全场回放（赛场原声） 19:25,http://120.245.84.83:1234/970146461
-CBA 浙江浙商证券VS南京同曦宙光 全场回放（王冠证） 19:25,http://120.245.84.83:1234/970142102
-CBA 浙江浙商证券VS南京同曦宙光 全场回放（王港） 19:25,http://120.245.84.83:1234/970142345
-CBA 浙江浙商证券VS南京同曦宙光 全场回放（赛场原声） 19:25,http://120.245.84.83:1234/970145842
-CBA 浙江浙商证券VS南京同曦宙光 全场回放（郭知昊） 19:25,http://120.245.84.83:1234/970142498
-CBA 深圳马可波罗VS浙江稠州金租 浙江主队 19:25,http://120.245.84.83:1234/970022348
-CBA 深圳马可波罗VS浙江稠州金租 深圳主队 19:25,http://120.245.84.83:1234/970022383
-CBA 深圳马可波罗VS浙江稠州金租 赛场原声 19:25,http://120.245.84.83:1234/970022340
-CBA 深圳马可波罗VS浙江稠州金租 连睿 苏群 19:15,http://120.245.84.83:1234/970022403
-CBA 福建晋江文旅VS广州智都集团 寇逸豪 19:20,http://120.245.84.83:1234/970022189
-CBA 福建晋江文旅VS广州智都集团 广州主队 19:25,http://120.245.84.83:1234/970022125
-CBA 福建晋江文旅VS广州智都集团 福建主队 19:25,http://120.245.84.83:1234/970022139
-CBA 福建晋江文旅VS广州智都集团 赛场原声 19:25,http://120.245.84.83:1234/970022115
-CBA 辽宁本钢VS广东东阳光 全场回放（哈秋） 19:25,http://120.245.84.83:1234/970143366
-CBA 辽宁本钢VS广东东阳光 全场回放（杨健、杨鸣、杜锋、苏群） 19:25,http://120.245.84.83:1234/970143497
-CBA 辽宁本钢VS广东东阳光 全场回放（篮色狂想） 19:25,http://120.245.84.83:1234/970137290
-CBA 辽宁本钢VS广东东阳光 全场回放（莫俊祺） 19:25,http://120.245.84.83:1234/970148121
-CBA 辽宁本钢VS广东东阳光 全场回放（赛场原声） 19:25,http://120.245.84.83:1234/970147902
-CBDL 上海vs浙江 赛场原声 17:50,http://120.245.84.83:1234/970023214
-CBDL 北京vs北控 赛场原声 19:50,http://120.245.84.83:1234/970023145
-CBDL 北控93-96天津 全场回放（赛场原声） 17:50,http://120.245.84.83:1234/970142441
-CBDL 北控vs辽宁 赛场原声 19:50,http://120.245.84.83:1234/970023089
-CBDL 吉林vs北京 赛场原声 17:50,http://120.245.84.83:1234/970023046
-CBDL 天津vs吉林 赛场原声 17:50,http://120.245.84.83:1234/970023115
-CBDL 宁波86-92上海 26/27赛季CBDL衡水赛区第3轮全场回放：宁波vs上海（赛场原声） 19:50,http://120.245.84.83:1234/970150148
-CBDL 宁波vs浙证 赛场原声 17:50,http://120.245.84.83:1234/970023349
-CBDL 山东vs南京 赛场原声 16:50,http://120.245.84.83:1234/970023147
-CBDL 山西vs江苏 赛场原声 18:50,http://120.245.84.83:1234/970023184
-CBDL 江苏69-53山东 全场回放（赛场原声） 16:50,http://120.245.84.83:1234/970137557
-CBDL 江苏vs南京 赛场原声 16:50,http://120.245.84.83:1234/970023217
-CBDL 浙江79-93福建 全场回放（赛场原声） 17:50,http://120.245.84.83:1234/970138983
-CBDL 浙证vs福建 赛场原声 19:50,http://120.245.84.83:1234/970023333
-CBDL 福建vs上海 赛场原声 19:50,http://120.245.84.83:1234/970023373
-CBDL 青岛119-65南京 全场回放（赛场原声） 18:50,http://120.245.84.83:1234/970149254
-CBDL 青岛vs山西 赛场原声 18:50,http://120.245.84.83:1234/970023242
 CCTV1 综合,http://60.223.94.153:9003/hls/1/index.m3u8
+CCTV1-综合,http://139.227.221.198:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV1-综合,http://183.239.248.218:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1-综合,http://58.54.146.106:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10 科教,http://60.223.94.153:9003/hls/10/index.m3u8
+CCTV10-科教,http://139.227.221.198:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV10-科教,http://183.239.248.218:8181/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10-科教,http://58.54.146.106:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11 戏曲,http://60.223.94.153:9003/hls/11/index.m3u8
+CCTV11-戏曲,http://139.227.221.198:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV11-戏曲,http://183.239.248.218:8181/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11-戏曲,http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12 社会与法,http://60.223.94.153:9003/hls/12/index.m3u8
+CCTV12-社会与法,http://139.227.221.198:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV12-社会与法,http://183.239.248.218:8181/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12-社会与法,http://58.54.146.106:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13 新闻,http://60.223.94.153:9003/hls/13/index.m3u8
+CCTV13-新闻,http://139.227.221.198:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV13-新闻,http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14 少儿,http://60.223.94.153:9003/hls/14/index.m3u8
+CCTV14-少儿,http://139.227.221.198:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV14-少儿,http://58.54.146.106:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15 音乐,http://60.223.94.153:9003/hls/15/index.m3u8
+CCTV15-音乐,http://139.227.221.198:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV15-音乐,http://183.239.248.218:8181/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15-音乐,http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV17农业农村,http://123.115.202.110:5001/673168256
-CCTV17农业农村,http://120.245.84.83:1234/673168256
 CCTV2 财经,http://60.223.94.153:9003/hls/2/index.m3u8
+CCTV2-财经,http://139.227.221.198:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV2-财经,http://183.239.248.218:8181/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2-财经,http://58.54.146.106:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3 综艺,http://60.223.94.153:9003/hls/3/index.m3u8
+CCTV3-综艺,http://139.227.221.198:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV3-综艺,http://58.54.146.106:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4 中文国际,http://60.223.94.153:9003/hls/4/index.m3u8
+CCTV4-国际,http://139.227.221.198:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV4-国际,http://183.239.248.218:8181/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4-国际,http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5 体育,http://60.223.94.153:9003/hls/5/index.m3u8
 CCTV5+体育赛事,http://123.115.202.110:5001/641886773
 CCTV5+体育赛事,http://123.115.202.110:5001/hls/17/index.m3u8
 CCTV5+体育赛事,http://123.115.202.110:5001/udp://239.3.3.17:10001
-CCTV5+体育赛事,http://120.245.84.83:1234/641886773
 CCTV5+（高清）,http://218.13.139.26:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5+（高清）,http://gd.109926.xyz:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5-体育,http://139.227.221.198:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV5-体育,http://58.54.146.106:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6 电影,http://60.223.94.153:9003/hls/6/index.m3u8
+CCTV6-电影,http://139.227.221.198:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV6-电影,http://58.54.146.106:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7 国防军事,http://60.223.94.153:9003/hls/7/index.m3u8
+CCTV7-军农,http://139.227.221.198:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV7-军农,http://183.239.248.218:8181/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7-军农,http://58.54.146.106:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8 电视剧,http://60.223.94.153:9003/hls/8/index.m3u8
+CCTV8-电视剧,http://139.227.221.198:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV8-电视剧,http://58.54.146.106:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9 纪录,http://60.223.94.153:9003/hls/9/index.m3u8
+CCTV9-纪录,http://139.227.221.198:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV9-纪录,http://58.54.146.106:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CGTN Documentary,https://123.115.202.110:5001/live/doccgtn.m3u8
 CGTN外语纪录,http://123.115.202.110:5001/609006487
-CGTN外语纪录,http://120.245.84.83:1234/609006487
 CGTN西班牙语,http://123.115.202.110:5001/609006450
-CGTN西班牙语,http://120.245.84.83:1234/609006450
 CGTN记录频道,http://58.54.146.106:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 CGTN阿拉伯语,http://123.115.202.110:5001/609154345
-CGTN阿拉伯语,http://120.245.84.83:1234/609154345
-CHC高清电影高清,http://221.179.116.213:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 CW Forever,https://123.115.202.110:5001/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
 CW Gold,https://123.115.202.110:5001/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8
 China Travel,https://123.115.202.110:5001/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
@@ -990,7 +862,6 @@ Comedy Movies,https://123.115.202.110:5001/v1/master/0547f18649bd788bec7b67b746e
 Comedy TV,https://123.115.202.110:5001/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/playlist.m3u8
 Drama Movies,https://123.115.202.110:5001/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8
 Family,https://123.115.202.110:5001/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8
-G 导视HD,http://221.179.116.213:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
 GRTN生活,http://123.115.202.110:5001/proxy/gdtv-102.m3u8
 IPTV-3,http://110.72.64.226:808/hls/2012/index.m3u8
 IPTV-3,http://110.72.87.245:808/hls/2012/index.m3u8
@@ -1019,43 +890,6 @@ LG 1 Film,https://123.115.202.110:5001/playlist.m3u8?network_id=15465&avod=1&cop
 LG 1 Spotlight,https://123.115.202.110:5001/playlist.m3u8?network_id=13959&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 Love Nature 4K,https://123.115.202.110:5001/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 Mytime Movie,https://123.115.202.110:5001/playlist.m3u8
-NBA 公牛VS篮网 姜帆 闫宇峰 秋童 08:30,http://120.245.84.83:1234/970055540
-NBA 公牛VS篮网 英文原声 08:55,http://120.245.84.83:1234/970055569
-NBA 尼克斯VS奇才 周赫 06:55,http://120.245.84.83:1234/970055613
-NBA 尼克斯VS奇才 英文原声 06:55,http://120.245.84.83:1234/970055681
-NBA 开拓者VS灰熊 全场回放（AI字幕） 10:55,http://120.245.84.83:1234/970129541
-NBA 开拓者VS灰熊 全场回放（粤语） 10:55,http://120.245.84.83:1234/970129292
-NBA 开拓者VS灰熊 全场回放（英文原声） 10:55,http://120.245.84.83:1234/970129297
-NBA 开拓者VS灰熊 全场回放（连睿、杜锋、周鹏、裴优） 10:55,http://120.245.84.83:1234/970127716
-NBA 开拓者VS灰熊 全场回放（邢晨） 10:55,http://120.245.84.83:1234/970129213
-NBA 开拓者VS灰熊 全场回放（闽南语） 10:55,http://120.245.84.83:1234/970129303
-NBA 掘金VS国王 王冠证 郭维盛 殷文玉 09:30,http://120.245.84.83:1234/970055007
-NBA 掘金VS国王 英文原声 09:55,http://120.245.84.83:1234/970055094
-NBA 森林狼VS快船 英文原声 07:55,http://120.245.84.83:1234/970055764
-NBA 森林狼VS快船 邵化谦 邢晨 07:55,http://120.245.84.83:1234/970055714
-NBA 步行者VS热火 英文原声 07:55,http://120.245.84.83:1234/970055232
-NBA 步行者VS热火 蔡凯臣 曾令旭 季孟年 07:30,http://120.245.84.83:1234/970055269
-NBA 活塞VS凯尔特人 全场回放（AI字幕） 08:00,http://120.245.84.83:1234/970123568
-NBA 活塞VS凯尔特人 全场回放（粤语） 08:00,http://120.245.84.83:1234/970123602
-NBA 活塞VS凯尔特人 全场回放（英文原声） 08:00,http://120.245.84.83:1234/970123899
-NBA 活塞VS凯尔特人 全场回放（蔡凯臣、苏群、季孟年、拜月宁） 08:00,http://120.245.84.83:1234/970123456
-NBA 火箭VS太阳 英文原声 04:25,http://120.245.84.83:1234/970055462
-NBA 火箭VS太阳 连睿 周鹏 04:25,http://120.245.84.83:1234/970054909
-NBA 爵士VS雄鹿 王凯 05:55,http://120.245.84.83:1234/970055117
-NBA 爵士VS雄鹿 英文原声 05:55,http://120.245.84.83:1234/970055222
-NBA 猛龙VS黄蜂 张泽欣 08:25,http://120.245.84.83:1234/970055398
-NBA 猛龙VS黄蜂 英文原声 08:25,http://120.245.84.83:1234/970055444
-NBA 雷霆VS湖人 智能字幕 07:30,http://120.245.84.83:1234/970078630
-NBA 雷霆VS湖人 杨健 马健 曾令旭 07:30,http://120.245.84.83:1234/970055866
-NBA 雷霆VS湖人 洪荒 07:55,http://120.245.84.83:1234/970055974
-NBA 雷霆VS湖人 英文原声 07:55,http://120.245.84.83:1234/970055947
-NBA 雷霆VS湖人 莫俊祺 07:55,http://120.245.84.83:1234/970055961
-NBA 骑士VS魔术 姜帆 王润陶 闫宇峰 06:30,http://120.245.84.83:1234/970055466
-NBA 骑士VS魔术 英文原声 06:55,http://120.245.84.83:1234/970055501
-NBA 鹈鹕VS勇士 智能字幕 08:30,http://120.245.84.83:1234/970078633
-NBA 鹈鹕VS勇士 李天宇 于德豪 郭维盛 08:30,http://120.245.84.83:1234/970055707
-NBA 鹈鹕VS勇士 英文原声 08:55,http://120.245.84.83:1234/970055780
-NBA 鹈鹕VS勇士 董倡硕 08:55,http://120.245.84.83:1234/970055735
 NHL FAST,https://123.115.202.110:5001/playlist1080p.m3u8
 New Kmovies,https://123.115.202.110:5001/api/manifest.m3u8?tp=lg_channels&channel_name=newkmovies&channel_id=newid_219&mpf=adfc204d-39af1962-13a2f01a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=b62c2c8b-8316a771-295eba28-f4663ddd&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 Outdoor Channel,https://123.115.202.110:5001/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
@@ -1071,35 +905,13 @@ TVB亚洲武侠,https://123.115.202.110:5001/163189/yzwx
 Thriller TV,https://123.115.202.110:5001/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
 Thrillers,https://123.115.202.110:5001/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6482/12886224-4a4c-4671-9894-f33d4197ac53/4.m3u8
 Top Movies,https://123.115.202.110:5001/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/master.m3u8
-UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00,http://120.245.84.83:1234/970023033
-WCBA 上海浦发银行VS石家庄英励 解说 19:20,http://120.245.84.83:1234/969324035
-WCBA 上海浦发银行VS石家庄英励 赛场原声 19:20,http://120.245.84.83:1234/969324060
-WCBA 北京首钢VS贵州三力 全场回放 19:20,http://120.245.84.83:1234/970150127
-WCBA 北京首钢VS贵州三力 赛场原声 19:20,http://120.245.84.83:1234/969324208
-WCBA 四川远达美乐VS河南豫光金铅 解说 19:20,http://120.245.84.83:1234/969323982
-WCBA 四川远达美乐VS河南豫光金铅 赛场原声 19:20,http://120.245.84.83:1234/969323995
-WCBA 山东赤水河酒VS大连文体旅 全场回放（赛场原声） 19:20,http://120.245.84.83:1234/970147303
-WCBA 山西竹叶青酒VS广东奥普特 全场回放（官方解说） 19:20,http://120.245.84.83:1234/970145494
-WCBA 山西竹叶青酒VS广东奥普特 全场回放（赛场原声） 19:20,http://120.245.84.83:1234/970145383
-WCBA 广西中桂金海VS陕西榆林天泽 解说 19:20,http://120.245.84.83:1234/969814024
-WCBA 广西中桂金海VS陕西榆林天泽 赛场原声 19:20,http://120.245.84.83:1234/969324187
-WCBA 晋江众腾VS厦门银行 赛场原声 19:20,http://120.245.84.83:1234/969324160
-WCBA 武汉盛帆黄鹤VS新疆天山 解说 19:20,http://120.245.84.83:1234/969324096
-WCBA 武汉盛帆黄鹤VS新疆天山 赛场原声 19:20,http://120.245.84.83:1234/969324115
-WCBA 江苏南钢VS合肥文旅 全场回放（赛场原声） 19:20,http://120.245.84.83:1234/970148045
-WTT 徐铭辰、侯英超、程靖淇前瞻总决赛 徐铭辰 侯英超 程靖淇 18:00,http://120.245.84.83:1234/970117400
-WTT 抽签仪式 赛场原声 14:00,http://120.245.84.83:1234/970119508
-WTT 抽签仪式 高文清 14:00,http://120.245.84.83:1234/970119531
 WildEarth,https://123.115.202.110:5001/masterR1080p.m3u8
 World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 《红男绿女》慢直播,http://123.115.202.110:5001/proxy/jlntv-slow-red-man-green-woman.m3u8
 三明综合,https://123.115.202.110:5001/hb_smtv/sd/live.m3u8?_upt=c6bc583a1796561869
 三汊河,https://123.115.202.110:5001/hls/e01482be-9a78-4c14-a76a-250f733fd993/index.m3u8
 上海新闻综合,http://123.115.202.110:5001/proxy/kankanews-2.m3u8
-上海第一财经,http://120.245.84.83:1234/608780988
 上视东方影视,http://123.115.202.110:5001/617290047
-上视东方影视,http://120.245.84.83:1234/617290047
-上视新闻综合,http://120.245.84.83:1234/651632657
 东平民生,http://123.115.202.110:5001/sdcounty-187-11
 东平综合,http://123.115.202.110:5001/sdcounty-187-9
 东方高清,http://110.72.64.226:808/hls/1004/index.m3u8
@@ -1132,24 +944,7 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 东营科教,http://123.115.202.110:5001/sdcounty-537-7
 东阳新闻综合,http://123.115.202.110:5001/proxy/zhejiang-local-dongyang.m3u8
 中华特产,http://123.115.202.110:5001/959986618
-中华特产,http://120.245.84.83:1234/959986618
-中国传承足球明星联赛 上海老甲A明星足球队VS四川兴元传承明星队 解说 18:50,http://120.245.84.83:1234/969943592
-中国传承足球明星联赛 上海老甲A明星足球队VS四川兴元传承明星队 赛场原声 18:50,http://120.245.84.83:1234/969943637
-中国传承足球明星联赛 佛山传承足球队VS广东嘉瀚科技明星队 解说 09:50,http://120.245.84.83:1234/969943140
-中国传承足球明星联赛 佛山传承足球队VS广东嘉瀚科技明星队 赛场原声 09:50,http://120.245.84.83:1234/969943200
-中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 解说 15:50,http://120.245.84.83:1234/969943772
-中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 赛场原声 15:50,http://120.245.84.83:1234/969943799
-中国传承足球明星联赛 山东泰山传承足球队VS深圳传承明星足球队 解说 13:50,http://120.245.84.83:1234/969943308
-中国传承足球明星联赛 山东泰山传承足球队VS深圳传承明星足球队 赛场原声 13:50,http://120.245.84.83:1234/969943333
-中国传承足球明星联赛 广西传承明星足球队VS云南省昆明凤凰橡胶足球队 解说 13:50,http://120.245.84.83:1234/969943269
-中国传承足球明星联赛 广西传承明星足球队VS云南省昆明凤凰橡胶足球队 赛场原声 13:50,http://120.245.84.83:1234/969943296
-中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 解说 15:50,http://120.245.84.83:1234/969943819
-中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 赛场原声 15:50,http://120.245.84.83:1234/969943836
-中国传承足球明星联赛 陕西佳鑫伟业足球队VS青岛海浪明星联足球队 解说 09:50,http://120.245.84.83:1234/969943224
-中国传承足球明星联赛 陕西佳鑫伟业足球队VS青岛海浪明星联足球队 赛场原声 09:50,http://120.245.84.83:1234/969943232
 中国农林卫视,http://123.115.202.110:5001/956904896
-中国农林卫视,http://120.245.84.83:1234/956904896
-中国篮球城市冠军联赛 广东99-75辽宁 全场回放（赛场原声） 19:20,http://120.245.84.83:1234/970145817
 临朐新闻,http://123.115.202.110:5001/sdcounty-205-39
 临江市·江心岛,http://123.115.202.110:5001/proxy/jlntv-slow-jiangxin-island.m3u8
 临汾-1,http://123.115.202.110:5001/relay/shanxi-linfen-1.m3u8
@@ -1178,42 +973,17 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 云南｜景迈山,http://123.115.202.110:5001/proxy/livechina-tms05.m3u8
 云南｜樱花谷,http://123.115.202.110:5001/proxy/livechina-taishan01.m3u8
 云南｜瓦窑镇瓦窑码头,http://123.115.202.110:5001/proxy/livechina-hsxhdxg.m3u8
-五华,http://221.179.116.213:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 五四广场,https://123.115.202.110:5001/aqdwsgc2022/manifest.m3u8
 五莲文化旅游,http://123.115.202.110:5001/sdcounty-299-12
 五莲综合,http://123.115.202.110:5001/sdcounty-299-10
 五马渡,https://123.115.202.110:5001/hls/019fe26e-5595-4330-a3be-df72d5e01e6b/index.m3u8
-亚冠精英 利雅得新月VS艾因 兰子非 02:00,http://120.245.84.83:1234/970014419
-亚冠精英 利雅得新月VS艾因 智能解说 02:10,http://120.245.84.83:1234/970025919
-亚冠精英 利雅得新月VS艾因 赛场原声 02:00,http://120.245.84.83:1234/970014493
-亚冠精英 塔什干棉农VS大不里士拖拉机 智能解说 21:40,http://120.245.84.83:1234/970025659
-亚冠精英 塔什干棉农VS大不里士拖拉机 李霄 21:30,http://120.245.84.83:1234/970013747
-亚冠精英 塔什干棉农VS大不里士拖拉机 赛场原声 21:30,http://120.245.84.83:1234/970013766
-亚冠精英 德黑兰独立VS费尔干纳石油工人 智能解说 02:10,http://120.245.84.83:1234/970025943
-亚冠精英 德黑兰独立VS费尔干纳石油工人 李霄 02:00,http://120.245.84.83:1234/970014132
-亚冠精英 德黑兰独立VS费尔干纳石油工人 赛场原声 02:00,http://120.245.84.83:1234/970014159
-亚冠精英 胡拜尔库迪西亚VS北部区体育 孙雨轩 23:45,http://120.245.84.83:1234/970013853
-亚冠精英 胡拜尔库迪西亚VS北部区体育 智能解说 23:55,http://120.245.84.83:1234/970025719
-亚冠精英 胡拜尔库迪西亚VS北部区体育 赛场原声 23:45,http://120.245.84.83:1234/970013876
-亚冠精英 萨德VS巴格达空军 石庆圣 02:00,http://120.245.84.83:1234/970014278
-亚冠精英 萨德VS巴格达空军 赛场原声 02:00,http://120.245.84.83:1234/970014355
-亚冠精英 迪拜祈祷VS吉达联合 张昊泽 23:45,http://120.245.84.83:1234/970013956
-亚冠精英 迪拜祈祷VS吉达联合 智能解说 23:55,http://120.245.84.83:1234/970025873
-亚冠精英 迪拜祈祷VS吉达联合 赛场原声 23:45,http://120.245.84.83:1234/970014031
-亚洲大学生篮球联赛 上海交通大学VS延世大学 全场回放 16:45,http://120.245.84.83:1234/970143787
-亚洲大学生篮球联赛 上海交通大学VS延世大学 全场回放 16:45,http://120.245.84.83:1234/970144497
-亚洲大学生篮球联赛 上海交通大学VS延世大学 全场回放（赛场原声） 16:45,http://120.245.84.83:1234/970139738
 仙游电视台,http://123.115.202.110:5001/relay/putian-xianyou.m3u8
 任城影视娱乐,http://123.115.202.110:5001/sdcounty-73-9
 任城新闻综合,http://123.115.202.110:5001/sdcounty-73-8
-优漫卡通频道,http://120.245.84.83:1234/626064703
 体坛名栏汇,http://123.115.202.110:5001/629943305
-体坛名栏汇,http://120.245.84.83:1234/629943305
-体育休闲频道,http://120.245.84.83:1234/626064707
 保定,http://123.115.202.110:5001/relay/hebtv-11605042.m3u8
 兖州生活,http://123.115.202.110:5001/sdcounty-231-3
 兖州综合,http://123.115.202.110:5001/sdcounty-231-1
-公共新闻频道,http://120.245.84.83:1234/626064693
 兰山电视台,http://123.115.202.110:5001/sdcounty-201-1
 兰陵公共,http://123.115.202.110:5001/sdcounty-113-133
 兰陵综合,http://123.115.202.110:5001/sdcounty-113-131
@@ -1264,17 +1034,13 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 北极阁,https://123.115.202.110:5001/hls/157b42cc-93a7-42aa-89e7-0a07452ad4c3/index.m3u8
 单县新闻综合,http://123.115.202.110:5001/sdcounty-155-2
 南京十八·生活,https://123.115.202.110:5001/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
-南京十八频道,http://120.245.84.83:1234/838151753
 南京南站,https://123.115.202.110:5001/hls/ed208474-9d66-48d1-adfe-55f0d783915c/index.m3u8
-南京教科频道,http://120.245.84.83:1234/838153729
 南京教育科技,https://123.115.202.110:5001/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
 南京文旅纪录,https://123.115.202.110:5001/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
 南京新闻综合,https://123.115.202.110:5001/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
-南京新闻综合频道,http://120.245.84.83:1234/838109047
 南京眼,https://123.115.202.110:5001/hls/2496cb32-fa2a-469b-bfd7-2d1991d671d5/index.m3u8
 南充综合,http://123.115.202.110:5001/relay/sichuan-cities-nctv1.m3u8
 南平综合,https://123.115.202.110:5001/hb_nptv/sd/live.m3u8?_upt=d4240dfa1796561869
-南方一高清,http://221.179.116.213:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 南方卫视,http://110.72.64.226:808/hls/81/index.m3u8
 南方卫视,http://110.72.87.245:808/hls/81/index.m3u8
 南方卫视,http://110.72.67.11:808/hls/81/index.m3u8
@@ -1286,10 +1052,8 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 南方卫视,http://110.72.80.70:808/hls/81/index.m3u8
 南方卫视,http://110.72.76.157:808/hls/81/index.m3u8
 南方影视,http://123.115.202.110:5001/614961829
-南方影视,http://120.245.84.83:1234/614961829
 南通公共,http://123.115.202.110:5001/proxy/nantong-3.m3u8
 南通新闻综合,http://123.115.202.110:5001/proxy/nantong-1.m3u8
-南通新闻综合,http://120.245.84.83:1234/955227985
 南通社教,http://123.115.202.110:5001/proxy/nantong-2.m3u8
 博兴生活,http://123.115.202.110:5001/sdcounty-207-4
 博兴综合,http://123.115.202.110:5001/sdcounty-207-3
@@ -1300,17 +1064,12 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 双流综合,http://123.115.202.110:5001/chengdu-sl
 台儿庄新闻综合,http://123.115.202.110:5001/sdcounty-185-2
 吉林乡村,http://123.115.202.110:5001/proxy/jlntv-rural.m3u8
-吉林乡村频道,http://120.245.84.83:1234/968553176
 吉林影视,http://123.115.202.110:5001/proxy/jlntv-movies.m3u8
 吉林影视频道,http://123.115.202.110:5001/968553184
-吉林影视频道,http://120.245.84.83:1234/968553184
 吉林新闻综合,http://123.115.202.110:5001/proxy/jlntv-jilin-city.m3u8
 吉林生活,http://123.115.202.110:5001/proxy/jlntv-life.m3u8
-吉林生活频道,http://120.245.84.83:1234/968553133
 吉林综艺文化,http://123.115.202.110:5001/proxy/jlntv-variety-culture.m3u8
-吉林综艺文化频道,http://120.245.84.83:1234/968553163
 吉林都市,http://123.115.202.110:5001/proxy/jlntv-city.m3u8
-吉林都市频道,http://120.245.84.83:1234/968553190
 吉林｜北山公园,http://123.115.202.110:5001/proxy/livechina-hkylxs03.m3u8
 吉林｜朱雀云顶远眺,http://123.115.202.110:5001/proxy/livechina-hsxksqj.m3u8
 吉林｜松花江吉林市区段,http://123.115.202.110:5001/proxy/livechina-zh03.m3u8
@@ -1320,11 +1079,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 呼伦贝尔,http://123.115.202.110:5001/proxy/nmtv-hulunbuir.m3u8
 呼和浩特,http://123.115.202.110:5001/proxy/nmtv-hohhot.m3u8
 和美乡途轮播台,http://123.115.202.110:5001/713591450
-和美乡途轮播台,http://120.245.84.83:1234/713591450
-咪咕3X3篮球联赛 咪咕3x3北京大区赛决赛 2026咪咕3X3篮球联赛北京大区赛决赛全场回放（赛场原声） 16:00,http://120.245.84.83:1234/970142722
-咪咕3X3篮球联赛 咪咕3x3厦门大区赛决赛 2026咪咕3x3篮球联赛厦门大区赛决赛全场回放（赛场原声） 15:00,http://120.245.84.83:1234/970137562
-咪咕体育日报 undefined 咪咕体育日报 第264期 08:00,http://120.245.84.83:1234/969920702
-咪咕体育日报 undefined 咪咕体育日报 第265期 08:00,http://120.245.84.83:1234/969920673
 哈萨克语新闻综合,http://123.115.202.110:5001/relay/xjtv-3.m3u8
 唐山,http://123.115.202.110:5001/relay/hebtv-11605039.m3u8
 商河影视,http://123.115.202.110:5001/sdcounty-97-2
@@ -1337,19 +1091,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 四川｜安顺廊桥,http://123.115.202.110:5001/proxy/livechina-zsslsjjfsd.m3u8
 四平新闻综合,http://123.115.202.110:5001/proxy/jlntv-siping.m3u8
 四海钓鱼,http://123.115.202.110:5001/637444975
-四海钓鱼,http://120.245.84.83:1234/637444975
-国际乒联混合团体世界杯 周冠达、侯英超、程靖淇带你复盘 周冠达 侯英超 程靖淇 19:00,http://120.245.84.83:1234/969666994
-国际乒联混合团体世界杯 国乒四连冠！莎莎横扫、楚钦2-1张本 【全场回放】中国8-1日本 08:30,http://120.245.84.83:1234/970150250
-国际乒联混合团体世界杯 国乒四连冠！莎莎横扫、楚钦2-1张本 【全场回放】中国8-1日本（周冠达、程靖淇） 08:30,http://120.245.84.83:1234/970146471
-国际乒联混合团体世界杯 国乒四连冠！莎莎横扫、楚钦2-1张本 【全场回放】中国台北8-5中国香港 08:30,http://120.245.84.83:1234/970139711
-国际乒联混合团体世界杯 第八日热身区 全场回放（一） 08:30,http://120.245.84.83:1234/970131453
-国际乒联混合团体世界杯 第八日热身区 全场回放（二） 08:30,http://120.245.84.83:1234/970136659
-国际乒联混合团体世界杯 韩国8-3德国摘铜牌 俄罗斯排位赛位居第五 【全场回放】德国3-8韩国 11:00,http://120.245.84.83:1234/970134277
-国际乒联混合团体世界杯 韩国8-3德国摘铜牌 俄罗斯排位赛位居第五 【全场回放】德国3-8韩国（张靖松） 11:00,http://120.245.84.83:1234/970131630
-国际乒联混合团体世界杯 韩国8-3德国摘铜牌 俄罗斯排位赛位居第五 【全场回放】斯洛伐克3-8克罗地亚 11:00,http://120.245.84.83:1234/970124594
-国际乒联混合团体世界杯 韩国8-3德国摘铜牌 俄罗斯排位赛位居第五 【全场回放】法国7-8俄罗斯 11:00,http://120.245.84.83:1234/970130853
-国际乒联混合团体世界杯 韩国8-3德国摘铜牌 俄罗斯排位赛位居第五 【全场回放】法国7-8俄罗斯（高文清） 11:00,http://120.245.84.83:1234/970128161
-国际马联场地障碍世界杯 西欧联赛西班牙拉科鲁尼亚站 尹少坤 20:00,http://120.245.84.83:1234/969974249
 城阳电视台,http://123.115.202.110:5001/sdcounty-403-5
 夏津公共,http://123.115.202.110:5001/sdcounty-223-2
 夏津综合,http://123.115.202.110:5001/sdcounty-223-1
@@ -1419,11 +1160,9 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 定州,http://123.115.202.110:5001/relay/hebtv-10936263.m3u8
 定陶综合,http://123.115.202.110:5001/sdcounty-27-7
 定陶综艺,http://123.115.202.110:5001/sdcounty-27-8
-宜兴新闻综合,http://120.245.84.83:1234/955227996
 宜宾新闻综合,http://123.115.202.110:5001/relay/sichuan-cities-ybtv1.m3u8
 宜宾科教文旅,http://123.115.202.110:5001/relay/sichuan-cities-ybtv2.m3u8
 家庭理财,http://123.115.202.110:5001/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
-宿迁新闻综合,http://120.245.84.83:1234/639731832
 寒亭新闻,http://123.115.202.110:5001/sdcounty-133-1
 寿光综合,http://123.115.202.110:5001/sdcounty-279-1
 寿光蔬菜,http://123.115.202.110:5001/sdcounty-279-3
@@ -1464,9 +1203,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 峄城综合,http://123.115.202.110:5001/sdcounty-209-1
 崂山频道,http://123.115.202.110:5001/sdcounty-295-1
 崇州电视台,http://123.115.202.110:5001/chengdu-cz
-川超 南充丝绸源点队VS眉山射天狼队 全场回放 18:35,http://120.245.84.83:1234/970147847
-川超 达州川汉子队VS广安板楯蛮队 全场回放 18:35,http://120.245.84.83:1234/970145830
-川超 阿坝州雪山雄鹰队VS广元剑门雄关队 赛场原声 13:30,http://120.245.84.83:1234/970009381
 巨野综合,http://123.115.202.110:5001/sdcounty-139-1
 巴中文旅生活,http://123.115.202.110:5001/relay/sichuan-cities-bztv2.m3u8
 巴中综合,http://123.115.202.110:5001/relay/sichuan-cities-bztv1.m3u8
@@ -1483,7 +1219,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 广东卫视（高清）,http://218.13.139.26:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视（高清）,http://gd.109926.xyz:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
 广东台经典剧,http://123.115.202.110:5001/proxy/gdtv-100.m3u8
-广东珠江频道,http://120.245.84.83:1234/639731952
 广东纪录片,http://123.115.202.110:5001/proxy/gdtv-94.m3u8
 广东｜福田红树林,http://123.115.202.110:5001/proxy/livechina-djyqyl1.m3u8
 广元新闻综合,http://123.115.202.110:5001/relay/sichuan-cities-gytv1.m3u8
@@ -1558,39 +1293,19 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 庆云综合,http://123.115.202.110:5001/sdcounty-5-9
 廊坊,http://123.115.202.110:5001/relay/hebtv-11605041.m3u8
 建党105周年巡礼,http://123.115.202.110:5001/713600957
-建党105周年巡礼,http://120.245.84.83:1234/713600957
 张家口,http://123.115.202.110:5001/relay/hebtv-11605035.m3u8
 张店一套,http://123.115.202.110:5001/sdcounty-101-1
 张店二套,http://123.115.202.110:5001/sdcounty-101-6
 彭州电视台,http://123.115.202.110:5001/chengdu-pz
-徐州新闻综合,http://120.245.84.83:1234/639731747
 德化电视台,https://123.115.202.110:5001/live/63a563ec75764af588f3215b0afa2588.m3u8
 德州新闻综合,http://123.115.202.110:5001/sdcounty-179-1
 德州经济生活,http://123.115.202.110:5001/sdcounty-179-2
-德甲 埃尔沃斯贝格VS斯图加特 李霄 00:15,http://120.245.84.83:1234/970010592
-德甲 埃尔沃斯贝格VS斯图加特 赛场原声 00:15,http://120.245.84.83:1234/970010569
-德甲 沙尔克04VS多特蒙德 全场回放（石庆圣、秦游夏） 22:15,http://120.245.84.83:1234/970150162
-德甲 法兰克福VS云达不莱梅 全场回放（周楚雄） 01:15,http://120.245.84.83:1234/970109363
 德阳新闻综合,http://123.115.202.110:5001/relay/sichuan-cities-dytv1.m3u8
 快速路大润发方向,https://123.115.202.110:5001/sxt1/manifest.m3u8
 忻州综合,http://123.115.202.110:5001/relay/shanxi-xinzhou-general.m3u8
 怒江综合,http://123.115.202.110:5001/proxy/yunnan-nujiang.m3u8
 惠民公共文化,http://123.115.202.110:5001/sdcounty-211-3
 惠民综合,http://123.115.202.110:5001/sdcounty-211-2
-意甲 AC米兰VS帕尔马 智能字幕 03:30,http://120.245.84.83:1234/970012186
-意甲 AC米兰VS帕尔马 石庆圣 李彦 03:30,http://120.245.84.83:1234/970010435
-意甲 AC米兰VS帕尔马 赛场原声 03:30,http://120.245.84.83:1234/970010412
-意甲 佛罗伦萨VS卡利亚里 张昊泽 03:30,http://120.245.84.83:1234/970010253
-意甲 佛罗伦萨VS卡利亚里 智能解说 03:40,http://120.245.84.83:1234/970052704
-意甲 佛罗伦萨VS卡利亚里 赛场原声 03:30,http://120.245.84.83:1234/970010164
-意甲 威尼斯VS萨索洛 吴奕博 01:15,http://120.245.84.83:1234/970010320
-意甲 威尼斯VS萨索洛 赛场原声 01:15,http://120.245.84.83:1234/970010293
-意甲 尤文图斯VS乌迪内斯 孙雨轩 刘腾 00:45,http://120.245.84.83:1234/970010549
-意甲 尤文图斯VS乌迪内斯 赛场原声 00:45,http://120.245.84.83:1234/970010476
-意甲 弗罗西诺内VS国际米兰 全场回放（刘腾、贺宇） 00:55,http://120.245.84.83:1234/970109223
-意甲 拉齐奥VS亚特兰大 全场回放（乔迁） 21:45,http://120.245.84.83:1234/970148775
-意甲 热那亚VS都灵 全场回放（马延峰） 19:15,http://120.245.84.83:1234/970142456
-意甲 那不勒斯VS莱切 全场回放（梁祥宇） 03:30,http://120.245.84.83:1234/970114292
 成华有线电视,http://123.115.202.110:5001/chengdu-ch
 成武综合,http://123.115.202.110:5001/sdcounty-131-1
 成武综艺,http://123.115.202.110:5001/sdcounty-131-2
@@ -1614,21 +1329,11 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 敦化市·雁鸣湖畔小山村,http://123.115.202.110:5001/proxy/jlntv-slow-a846ca8f53.m3u8
 文登一台,http://123.115.202.110:5001/sdcounty-91-7
 文登二台,http://123.115.202.110:5001/sdcounty-91-8
-斯诺克 张安达VS吴宜泽 【回放】张安达4-6吴宜泽（卢正浩） 03:00,http://120.245.84.83:1234/970114574
-斯诺克 张安达VS吴宜泽 【回放】张安达4-6吴宜泽（赛场原声） 03:00,http://120.245.84.83:1234/970115787
-斯诺克 特鲁姆普VS吴宜泽 26/27赛季斯诺克英锦赛决赛回放：特鲁姆普6-2吴宜泽（柏林） 21:00,http://120.245.84.83:1234/970150280
-斯诺克 特鲁姆普VS吴宜泽 AI智慧观赛 03:00,http://120.245.84.83:1234/970033829
-斯诺克 特鲁姆普VS吴宜泽 庞卫国 02:45,http://120.245.84.83:1234/970132683
-斯诺克 特鲁姆普VS吴宜泽 演播室：秦正 庞卫国 02:45,http://120.245.84.83:1234/969951180
-斯诺克 特鲁姆普VS吴宜泽 现场原声 03:00,http://120.245.84.83:1234/969810820
-斯诺克 特鲁姆普VS吴宜泽 解说：朱峰立 03:00,http://120.245.84.83:1234/970078136
-新动力量创一流,http://120.245.84.83:1234/713589837
 新庄立交,https://123.115.202.110:5001/hls/e75a4b63-c05f-49c1-9d53-9c24c09107de/index.m3u8
 新泰乡村,http://123.115.202.110:5001/sdcounty-59-3
 新泰综合,http://123.115.202.110:5001/sdcounty-59-2
 新津电视台,http://123.115.202.110:5001/chengdu-xj
 新片放映厅,http://123.115.202.110:5001/619495952
-新片放映厅,http://120.245.84.83:1234/619495952
 新疆体育健康,http://123.115.202.110:5001/relay/xjtv-7.m3u8
 新疆少儿,http://123.115.202.110:5001/relay/xjtv-8.m3u8
 新疆汉语综艺,http://123.115.202.110:5001/relay/xjtv-4.m3u8
@@ -1650,7 +1355,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 晋江电视台,https://123.115.202.110:5001/jjtv/sd/live.m3u8
 曲阜综合,http://123.115.202.110:5001/sdcounty-13-1
 曹县综合,http://123.115.202.110:5001/sdcounty-87-2
-最强综艺趴,http://120.245.84.83:1234/629942228
 朔州-1,http://123.115.202.110:5001/relay/shanxi-shuozhou-1.m3u8
 松原新闻综合,http://123.115.202.110:5001/proxy/jlntv-songyuan.m3u8
 松江融媒慢直播,http://123.115.202.110:5001/relay/songjiang-slow-live.m3u8
@@ -1661,24 +1365,13 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 桓台一套,http://123.115.202.110:5001/sdcounty-23-15
 桓台二套,http://123.115.202.110:5001/sdcounty-23-16
 梁山综合,http://123.115.202.110:5001/sdcounty-89-1
-梅州1,http://221.179.116.213:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-梅州2,http://221.179.116.213:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 武侯电视台,http://123.115.202.110:5001/chengdu-wh
 武城综合,http://123.115.202.110:5001/sdcounty-33-4
 武城综艺影视,http://123.115.202.110:5001/sdcounty-33-6
-永劫无间世界冠军赛 永劫无间世界冠军赛Day15 清流播出 16:00,http://120.245.84.83:1234/969665904
 江山电视一套,http://123.115.202.110:5001/proxy/zhejiang-local-jiangshan.m3u8
-江湖狂想·咪咕自制垂钓IP 揭幕战下篇·终极对战 2026江湖狂想·咪咕自制垂钓揭幕战下篇·终极对战全场回放（官方解说）（一）#江湖狂想 10:30,http://120.245.84.83:1234/970132917
-江湖狂想·咪咕自制垂钓IP 揭幕战下篇·终极对战 2026江湖狂想·咪咕自制垂钓揭幕战下篇·终极对战全场回放（官方解说）（二）#江湖狂想 10:30,http://120.245.84.83:1234/970136682
-江湖狂想·咪咕自制垂钓IP 揭幕战下篇·终极对战 2026江湖狂想·咪咕自制垂钓揭幕战下篇·终极对战全场回放（赛场原声）（一）#江湖狂想 10:30,http://120.245.84.83:1234/970131671
-江湖狂想·咪咕自制垂钓IP 揭幕战下篇·终极对战 2026江湖狂想·咪咕自制垂钓揭幕战下篇·终极对战全场回放（赛场原声）（二）#江湖狂想 10:30,http://120.245.84.83:1234/970137028
 江苏卫视（高清）,http://218.13.139.26:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 江苏卫视（高清）,http://gd.109926.xyz:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 江苏国际,http://123.115.202.110:5001/proxy/jstv-671.m3u8
-江苏国际,http://120.245.84.83:1234/626064674
-江苏城市频道,http://120.245.84.83:1234/626064714
-江苏影视频道,http://120.245.84.83:1234/626064697
-江苏综艺频道,http://120.245.84.83:1234/626065193
 江苏高清,http://110.72.64.226:808/hls/1007/index.m3u8
 江苏高清,http://110.72.87.245:808/hls/1007/index.m3u8
 江苏高清,http://110.72.67.11:808/hls/1007/index.m3u8
@@ -1750,20 +1443,8 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 泉州新闻综合,https://123.115.202.110:5001/hb_qztv/sd/live.m3u8?_upt=1bf59f5f1796561869
 泉州新闻综合,http://123.115.202.110:5001/proxy/quanzhou-news-tv.m3u8
 泉州闽南语,http://123.115.202.110:5001/proxy/quanzhou-minnan-tv.m3u8
-法甲 巴黎FCVS勒芒 全场回放（乔迁） 03:30,http://120.245.84.83:1234/970113525
-法甲 摩纳哥VS昂热 全场回放（邵煊） 03:30,http://120.245.84.83:1234/970113682
-法甲 斯特拉斯堡VS洛里昂 全场回放（张天翼） 03:30,http://120.245.84.83:1234/970113154
-法甲 朗斯VS勒阿弗尔 全场回放（刘一臻） 03:30,http://120.245.84.83:1234/970112418
-法甲 特鲁瓦VS里昂 全场回放（邵煊） 21:45,http://120.245.84.83:1234/970148998
-法甲 里尔VS欧塞尔 全场回放（盛斌） 00:00,http://120.245.84.83:1234/970106493
-法甲 雷恩VS布雷斯特 盛斌 00:00,http://120.245.84.83:1234/970010594
-法甲 雷恩VS布雷斯特 赛场原声 00:00,http://120.245.84.83:1234/970010614
-法甲 马赛VS尼斯 智能解说 03:40,http://120.245.84.83:1234/970050857
-法甲 马赛VS尼斯 赛场原声 03:30,http://120.245.84.83:1234/970010716
-法甲 马赛VS尼斯 鹿中原 03:30,http://120.245.84.83:1234/970010678
 泗水生活,http://123.115.202.110:5001/sdcounty-117-6
 泗水综合,http://123.115.202.110:5001/sdcounty-117-5
-泰州新闻综合,http://120.245.84.83:1234/639731818
 泸州新闻综合,http://123.115.202.110:5001/relay/sichuan-cities-lztv1.m3u8
 泸州科教生活,http://123.115.202.110:5001/relay/sichuan-cities-lztv3.m3u8
 洛阳文旅,https://123.115.202.110:5001/live/LYTV3.m3u8
@@ -1802,23 +1483,16 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 浙江｜嵊泗县中心渔港,http://123.115.202.110:5001/proxy/livechina-emsyh.m3u8
 海东综合频道,https://123.115.202.110:5001/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
 海南少儿,http://123.115.202.110:5001/hnntv-7
-海南广播电视总台少儿频道,http://120.245.84.83:1234/962067523
-海南广播电视总台文旅频道,http://120.245.84.83:1234/962067526
-海南广播电视总台新闻频道,http://120.245.84.83:1234/962067517
-海南广播电视总台社会与法频道,http://120.245.84.83:1234/962045223
-海南广播电视总台自贸频道,http://120.245.84.83:1234/962045226
 海南文旅,http://123.115.202.110:5001/hnntv-6
 海南新闻,http://123.115.202.110:5001/hnntv-3
 海南社会与法,http://123.115.202.110:5001/hnntv-4
 海南自贸,http://123.115.202.110:5001/hnntv-1
 海峡卫视,http://123.115.202.110:5001/849119120
 海峡卫视,http://123.115.202.110:5001/relay/fjtv-province-665248523855695872.m3u8
-海峡卫视,http://120.245.84.83:1234/849119120
 海阳综合,http://123.115.202.110:5001/sdcounty-255-1
 淄博新闻综合,http://123.115.202.110:5001/relay/gdy-2308-3185.m3u8
 淄川新闻,http://123.115.202.110:5001/sdcounty-75-1
 淄川生活,http://123.115.202.110:5001/sdcounty-75-2
-淮安新闻综合,http://120.245.84.83:1234/639731826
 深圳国际,http://123.115.202.110:5001/proxy/sztv-7944.m3u8
 深圳移动电视,http://123.115.202.110:5001/proxy/sztv-7869.m3u8
 深圳高清,http://110.72.64.226:808/hls/1008/index.m3u8
@@ -1897,9 +1571,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 湖南高清,http://110.72.71.182:808/hls/1003/index.m3u8
 湖南｜崀山八角寨,http://123.115.202.110:5001/proxy/livechina-hkts02.m3u8
 湖南｜田汉文化园,http://123.115.202.110:5001/proxy/livechina-zsslstpt.m3u8
-溧水新闻综合,http://120.245.84.83:1234/639737327
-滑冰系列赛 短道世巡赛北京站 2026/2027赛季短道速滑世界巡回赛中国北京站3全场回放（官方解说）（一）#短道速滑北京站来了 14:05,http://120.245.84.83:1234/970136902
-滑冰系列赛 短道世巡赛北京站 2026/2027赛季短道速滑世界巡回赛中国北京站3全场回放（官方解说）（二）#短道速滑北京站来了 14:05,http://120.245.84.83:1234/970137016
 滕州新闻综合,http://123.115.202.110:5001/sdcounty-103-2
 滨城电视台,http://123.115.202.110:5001/sdcounty-249-35
 漳州新闻综合,https://123.115.202.110:5001/hb_zztv/sd/live.m3u8?_upt=1ba81e871796561869
@@ -1915,25 +1586,10 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 澳亚卫视台,http://gd.109926.xyz:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 澳门体育,http://123.115.202.110:5001/tdm-sports
 澳门莲花卫视,http://123.115.202.110:5001/relay/lotustv-live.m3u8
-熊猫频道01高清,http://120.245.84.83:1234/609158151
-熊猫频道1,http://120.245.84.83:1234/608933610
-熊猫频道10,http://120.245.84.83:1234/609169285
-熊猫频道2,http://120.245.84.83:1234/608933640
-熊猫频道3,http://120.245.84.83:1234/608934619
-熊猫频道4,http://120.245.84.83:1234/608934721
-熊猫频道5,http://120.245.84.83:1234/608935104
-熊猫频道6,http://120.245.84.83:1234/608935797
-熊猫频道7,http://120.245.84.83:1234/609169286
-熊猫频道8,http://120.245.84.83:1234/609169287
-熊猫频道9,http://120.245.84.83:1234/609169226
 牟平综合,http://123.115.202.110:5001/sdcounty-281-1
 牡丹区新闻综合,http://123.115.202.110:5001/sdcounty-219-6
 牡丹区综艺,http://123.115.202.110:5001/sdcounty-219-17
 环翠综合,http://123.115.202.110:5001/sdcounty-213-5
-琼超 三沙VS东方 全场回放 19:35,http://120.245.84.83:1234/970149834
-琼超 五指山VS陵水 全场回放 15:30,http://120.245.84.83:1234/970136871
-琼超 屯昌VS临高 全场回放 15:30,http://120.245.84.83:1234/970136448
-琼超 昌江VS保亭 全场回放 19:35,http://120.245.84.83:1234/970144637
 甘孜综合,http://123.115.202.110:5001/relay/sichuan-cities-gztv1.m3u8
 甘肃公共应急,http://123.115.202.110:5001/relay/gansu-6.m3u8
 甘肃少儿,http://123.115.202.110:5001/relay/gansu-4.m3u8
@@ -1943,7 +1599,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 甘肃｜漳县贵清山植物园,http://123.115.202.110:5001/proxy/livechina-lsdfgfl.m3u8
 白城新闻综合,http://123.115.202.110:5001/proxy/jlntv-baicheng.m3u8
 白山新闻综合,http://123.115.202.110:5001/proxy/jlntv-baishan.m3u8
-盐城新闻综合,http://120.245.84.83:1234/639731825
 盐城电视一套,http://123.115.202.110:5001/proxy/yancheng-1.m3u8
 盐城电视二套,http://123.115.202.110:5001/proxy/yancheng-2.m3u8
 眉山综合,http://123.115.202.110:5001/relay/sichuan-cities-mstv1.m3u8
@@ -1977,20 +1632,12 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 绍兴公共,http://123.115.202.110:5001/relay/shaoxing-public.m3u8
 绍兴文化影视,http://123.115.202.110:5001/relay/shaoxing-culture.m3u8
 绍兴新闻综合,http://123.115.202.110:5001/relay/shaoxing-news.m3u8
-经典动画大集合,http://120.245.84.83:1234/629942219
 经典香港电影,http://123.115.202.110:5001/625703337
-经典香港电影,http://120.245.84.83:1234/625703337
 维吾尔语影视,http://123.115.202.110:5001/relay/xjtv-5.m3u8
 维吾尔语新闻综合,http://123.115.202.110:5001/relay/xjtv-2.m3u8
 绵阳新闻综合,http://123.115.202.110:5001/relay/sichuan-cities-mytv1.m3u8
 罗庄影视,http://123.115.202.110:5001/sdcounty-147-17
 罗庄综合,http://123.115.202.110:5001/sdcounty-147-1
-美国网球公开赛 精彩回顾：兹维列夫 vs 索内戈 赛场原声 12:00,http://120.245.84.83:1234/970049945
-美国网球公开赛 精彩回顾：吴易昺 vs 沃尔顿 【回放】吴易昺3-0沃尔顿（邱超） 15:00,http://120.245.84.83:1234/967142445
-美国网球公开赛 精彩回顾：弗罗丁 vs 莱巴金娜 赛场原声 16:00,http://120.245.84.83:1234/970049889
-美国网球公开赛 精彩回顾：王欣瑜 vs 阿朗戈 【回放】阿朗戈0-2王欣瑜（宋光振） 12:00,http://120.245.84.83:1234/967147860
-美国网球公开赛 精彩回顾：郑钦文vs柳托娃 赛场原声 12:00,http://120.245.84.83:1234/970049866
-美国网球公开赛 精彩回顾：霍达尔 vs 布云朝克特 赛场原声 18:00,http://120.245.84.83:1234/970049961
 肥城生活,http://123.115.202.110:5001/sdcounty-51-6
 肥城综合,http://123.115.202.110:5001/sdcounty-51-18
 胶宁高架福州路口,https://123.115.202.110:5001/sxt3/manifest.m3u8
@@ -2004,25 +1651,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 苏州生活资讯,https://123.115.202.110:5001/szgd/csztv5.m3u8
 苏州电影娱乐,https://123.115.202.110:5001/szgd/csztv4.m3u8
 苏州社会经济,https://123.115.202.110:5001/szgd/csztv2.m3u8
-英超 布伦特福德VS曼城 全场回放（江忠德） 03:45,http://120.245.84.83:1234/970113999
-英超 布伦特福德VS曼城 全场回放（石庆圣、李彦、邵凌霄） 03:45,http://120.245.84.83:1234/970113531
-英超 托特纳姆热刺VS阿森纳 4K赛场原声 00:15,http://120.245.84.83:1234/970011513
-英超 托特纳姆热刺VS阿森纳 Xtra数据视角 00:20,http://120.245.84.83:1234/970013085
-英超 托特纳姆热刺VS阿森纳 战术视角 00:20,http://120.245.84.83:1234/970012910
-英超 托特纳姆热刺VS阿森纳 智能英声中字 00:15,http://120.245.84.83:1234/970012269
-英超 托特纳姆热刺VS阿森纳 洪荒 00:15,http://120.245.84.83:1234/970010839
-英超 托特纳姆热刺VS阿森纳 球星视角 00:20,http://120.245.84.83:1234/970012879
-英超 托特纳姆热刺VS阿森纳 苏东 刘越 00:15,http://120.245.84.83:1234/970010874
-英超 托特纳姆热刺VS阿森纳 英文原声 00:15,http://120.245.84.83:1234/970010811
-英超 托特纳姆热刺VS阿森纳 詹俊 张路 郭小仙儿 23:50,http://120.245.84.83:1234/970010885
-英超 托特纳姆热刺VS阿森纳 陈凯冬 何辉 00:15,http://120.245.84.83:1234/970010860
-英超 托特纳姆热刺VS阿森纳 陈渤胄 00:15,http://120.245.84.83:1234/970010822
-英超 托特纳姆热刺VS阿森纳 飞猫视角 00:20,http://120.245.84.83:1234/970012957
-英超 曼联VS考文垂 全场回放（AI智慧观赛） 22:55,http://120.245.84.83:1234/970107663
-英超 曼联VS考文垂 全场回放（夏景俊、任锴） 22:55,http://120.245.84.83:1234/970110423
-英超 曼联VS考文垂 全场回放（孙雨轩、颜强、程思钦） 22:55,http://120.245.84.83:1234/970107909
-英超 纽卡斯尔联VS桑德兰 全场回放（林梦鸽） 21:45,http://120.245.84.83:1234/970149193
-英超 诺丁汉森林VS布莱顿 全场回放（刘焕） 01:15,http://120.245.84.83:1234/970111230
 茌平生活,http://123.115.202.110:5001/sdcounty-31-8
 茌平综合,http://123.115.202.110:5001/sdcounty-31-6
 荆州垄上高清,http://58.54.146.106:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2053,18 +1681,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 衢江综合,http://123.115.202.110:5001/proxy/zhejiang-local-qujiang.m3u8
 西宁新闻综合,https://123.115.202.110:5001/a65jur/96iln2.m3u8
 西湖明珠,http://123.115.202.110:5001/proxy/hangzhou-pearl.m3u8
-西甲 塞维利亚VS马拉加 孙雨轩 03:45,http://120.245.84.83:1234/970010753
-西甲 塞维利亚VS马拉加 智能解说 03:55,http://120.245.84.83:1234/970051004
-西甲 塞维利亚VS马拉加 赛场原声 03:45,http://120.245.84.83:1234/970010793
-西甲 奥萨苏纳VS埃尔切 全场回放（李霄） 20:45,http://120.245.84.83:1234/970148800
-西甲 巴塞罗那VS塞尔塔 全场回放（鹿中原、李欣） 03:45,http://120.245.84.83:1234/970114049
-西甲 比利亚雷亚尔VS皇家社会 全场回放（林梦鸽、孙雷） 01:15,http://120.245.84.83:1234/970109793
-西甲 赫塔菲VS瓦伦西亚 兰子非 01:15,http://120.245.84.83:1234/970010531
-西甲 赫塔菲VS瓦伦西亚 赛场原声 01:15,http://120.245.84.83:1234/970010563
-西甲 马德里竞技VS皇家贝蒂斯 张天翼 贺宇 03:45,http://120.245.84.83:1234/970010916
-西甲 马德里竞技VS皇家贝蒂斯 智能字幕 03:45,http://120.245.84.83:1234/970012200
-西甲 马德里竞技VS皇家贝蒂斯 智能解说 03:55,http://120.245.84.83:1234/970050912
-西甲 马德里竞技VS皇家贝蒂斯 赛场原声 03:45,http://120.245.84.83:1234/970010718
 西藏影视文化,http://123.115.202.110:5001/relay/xizang-film-culture.m3u8
 西藏藏语卫视,http://123.115.202.110:5001/relay/xizang-tibetan.m3u8
 西藏｜南迦巴瓦星空,http://123.115.202.110:5001/proxy/livechina-jhs05.m3u8
@@ -2103,26 +1719,7 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 费县综合,http://123.115.202.110:5001/sdcounty-41-119
 资阳新闻综合,http://123.115.202.110:5001/proxy/sichuan-cities-zytv1.m3u8
 赛事最经典,http://123.115.202.110:5001/646596895
-赛事最经典,http://120.245.84.83:1234/646596895
 赤峰,http://123.115.202.110:5001/proxy/nmtv-chifeng.m3u8
-足协杯 上海海港VS云南玉昆 全场回放（AI智慧观赛） 18:55,http://120.245.84.83:1234/970144822
-足协杯 上海海港VS云南玉昆 全场回放（AI智能解说） 18:55,http://120.245.84.83:1234/970146032
-足协杯 上海海港VS云南玉昆 全场回放（娄一晨、李彦、邵凌霄） 18:55,http://120.245.84.83:1234/970144695
-足协杯 上海海港VS云南玉昆 全场回放（苏东、刘越） 18:55,http://120.245.84.83:1234/970145392
-足总杯 克鲁VS普利茅斯 刘焕 23:00,http://120.245.84.83:1234/970017072
-足总杯 克鲁VS普利茅斯 智能解说 23:10,http://120.245.84.83:1234/970025566
-足总杯 克鲁VS普利茅斯 赛场原声 23:00,http://120.245.84.83:1234/970017049
-足总杯 多佛VS莱斯特城 全场回放（郭灿亮） 01:00,http://120.245.84.83:1234/970110069
-足总杯 巴罗VS基德明斯特 全场回放（黄航） 03:55,http://120.245.84.83:1234/970115084
-足总杯 普利茅斯公园大道VS巴尼特 智能解说 01:25,http://120.245.84.83:1234/970025593
-足总杯 普利茅斯公园大道VS巴尼特 谭逸雄 01:15,http://120.245.84.83:1234/970017125
-足总杯 普利茅斯公园大道VS巴尼特 赛场原声 01:15,http://120.245.84.83:1234/970017097
-足总杯 盖斯利VS诺茨郡 洪宇青 03:15,http://120.245.84.83:1234/970017171
-足总杯 盖斯利VS诺茨郡 赛场原声 03:15,http://120.245.84.83:1234/970017152
-足总杯 菲尔德VS卢顿 全场回放（张昊泽） 22:25,http://120.245.84.83:1234/970148918
-足总杯 萨里斯贝利VS布莱克浦 全场回放 20:10,http://120.245.84.83:1234/970144868
-足总杯 萨里斯贝利VS布莱克浦 全场回放 20:10,http://120.245.84.83:1234/970148811
-足总杯 萨里斯贝利VS布莱克浦 全场回放（鹿中原） 20:10,http://120.245.84.83:1234/970144073
 辽宁影视剧,http://123.115.202.110:5001/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
 辽宁｜沈阳浑河桥,http://123.115.202.110:5001/proxy/livechina-ljgcdsc.m3u8
 辽源新闻综合,http://123.115.202.110:5001/proxy/jlntv-liaoyuan.m3u8
@@ -2130,13 +1727,9 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 达州新闻综合,http://123.115.202.110:5001/proxy/sichuan-cities-dztv1.m3u8
 达州通川,http://123.115.202.110:5001/proxy/sichuan-cities-tctv.m3u8
 运城-1,http://123.115.202.110:5001/relay/shanxi-yuncheng-1.m3u8
-连云港新闻综合,http://120.245.84.83:1234/639731715
-逐马计划 2026中国田径协会10公里精英赛（揭西·河婆） 2026中国田径协会10公里精英赛（揭西·河婆）全场回放（赛场原声） 07:45,http://120.245.84.83:1234/970122513
-逐马计划 上海马拉松吴浩然视角 2026上海马拉松吴浩然视角全场回放（赛场原声） 07:00,http://120.245.84.83:1234/970122224
 通化市·浑江,http://123.115.202.110:5001/proxy/jlntv-slow-hunjiang.m3u8
 通化新闻综合,http://123.115.202.110:5001/proxy/jlntv-tonghua.m3u8
 通辽,http://123.115.202.110:5001/proxy/nmtv-tongliao.m3u8
-速度滑冰世界杯 荷兰海伦芬站3 解说 14:30,http://120.245.84.83:1234/970126734
 遂宁综合,http://123.115.202.110:5001/proxy/sichuan-cities-sntv1.m3u8
 邗江频道,https://123.115.202.110:5001/live/8c3.m3u8
 邛崃综合,http://123.115.202.110:5001/chengdu-ql
@@ -2164,7 +1757,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 钱江都市,http://123.115.202.110:5001/relay/cztv-102.m3u8
 锡林郭勒,http://123.115.202.110:5001/proxy/nmtv-xilingol.m3u8
 锦江电视,http://123.115.202.110:5001/chengdu-jj
-镇江新闻综合,http://120.245.84.83:1234/639731783
 长岛电视台,http://123.115.202.110:5001/sdcounty-175-1
 长春市·文化广场,http://123.115.202.110:5001/proxy/jlntv-slow-b194bc6da9.m3u8
 长春市·生态广场立交桥,http://123.115.202.110:5001/proxy/jlntv-slow-7baa8c144f.m3u8
@@ -2185,16 +1777,11 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 阿拉善,http://123.115.202.110:5001/proxy/nmtv-alxa.m3u8
 陆家嘴,http://123.115.202.110:5001/proxy/kankanews-scenic-15989.m3u8
 陕西体育休闲频道,http://123.115.202.110:5001/relay/shaanxi-sports-leisure.m3u8
-陕西体育休闲频道,http://120.245.84.83:1234/956909356
 陕西新闻资讯频道,http://123.115.202.110:5001/relay/shaanxi-news.m3u8
-陕西新闻资讯频道,http://120.245.84.83:1234/956909289
 陕西秦腔频道,http://123.115.202.110:5001/relay/shaanxi-qinqiang.m3u8
-陕西秦腔频道,http://120.245.84.83:1234/956909303
 陕西移动电视,http://123.115.202.110:5001/relay/shaanxi-mobile.m3u8
 陕西都市青春频道,http://123.115.202.110:5001/relay/shaanxi-urban-youth.m3u8
-陕西都市青春频道,http://120.245.84.83:1234/956909358
 陕西银龄频道,http://123.115.202.110:5001/relay/shaanxi-silver-age.m3u8
-陕西银龄频道,http://120.245.84.83:1234/956909362
 陕西｜乾陵景区,http://123.115.202.110:5001/proxy/livechina-taishan02.m3u8
 陕西｜西安钟楼,http://123.115.202.110:5001/proxy/livechina-blg03.m3u8
 陕西｜阎良关山石川河风景区,http://123.115.202.110:5001/proxy/livechina-nss01.m3u8
@@ -2218,11 +1805,6 @@ World Poker Tour,http://123.115.202.110:5001/relay/cp-5c94f50af529357e.m3u8
 香港卫视,http://123.115.202.110:5001/proxy/hkstv-live.m3u8
 香港翡翠,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 香港翡翠,http://gd.109926.xyz:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-马拉松系列赛 2026温氏食材云浮新兴半程马拉 2026温氏食材云浮新兴半程马拉全场回放（赛场原声） 07:15,http://120.245.84.83:1234/970123570
-马拉松系列赛 2026盈趣科技厦门海沧半程马拉松 2026盈趣科技厦门海沧半程马拉松全场回放（赛场原声） 06:45,http://120.245.84.83:1234/970120324
-马拉松系列赛 2026舟山群岛马拉松 2026舟山群岛马拉松全场回放（赛场原声） 06:45,http://120.245.84.83:1234/970127120
-马拉松系列赛 2026超级晋江·泉州晋江马拉松 2026超级晋江·泉州晋江马拉松全场回放（赛场原声） 07:15,http://120.245.84.83:1234/970128534
-马拉松系列赛 荣耀深圳马拉松 2026荣耀深圳马拉松全场回放（赛场原声） 06:30,http://120.245.84.83:1234/970120595
 高唐综合,http://123.115.202.110:5001/sdcounty-43-1
 高唐综艺,http://123.115.202.110:5001/sdcounty-43-5
 高密党建农科,http://123.115.202.110:5001/sdcounty-71-38
